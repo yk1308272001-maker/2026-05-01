@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>商品更新</h1>
+	<form th:action="@{/category/{categoryId}/edit(categoryId=${category.id})}" method="post">
+		<table border="1">
+			<tr>
+				<th>カテゴリー名</th>
+				<td>
+					<input type="text" name="name" th:value="${category.name}">
+				</td>
+			</tr>
+		</table>
+		<button>更新</button>
+	</form>
+</body>
+</html>
